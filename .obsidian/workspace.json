@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notes/inbox/八種估計模型.md",
+                "file": "notes/inbox/12-01會議紀錄.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "八種估計模型"
+              "title": "12-01會議紀錄"
             }
           },
           {
@@ -266,10 +266,11 @@
   },
   "active": "8831a2b1fafa3f7b",
   "lastOpenFiles": [
-    "notes/inbox/12-01會議紀錄.md",
-    "notes/inbox/11-24會議紀錄.md",
+    "notes/inbox/八種估計模型.md",
     "notes/inbox/11-10會議後問題.md",
     "notes/inbox/交換行前說明會提問.md",
+    "notes/inbox/12-01會議紀錄.md",
+    "notes/inbox/11-24會議紀錄.md",
     "CLAUDE.md",
     "Clippings/4th Place Solution.md",
     "Clippings/1st Place Solution.md",
@@ -283,7 +284,6 @@
     "notes/research/計算機攝影學 (Computational Photography).md",
     "notes/inbox/最佳化演算法報告須釐清部分.md",
     "notes/inbox/可以搞事的.md",
-    "notes/inbox/八種估計模型.md",
     "Clippings/Multi-scale MBES features, GBDTCNN ensemble, targeted flips.md",
     "Clippings/Biohub - Cell Tracking During Development 1.md",
     "Clippings/Predicting Student Health Risk.md",
