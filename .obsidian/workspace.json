@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "12-08會議紀錄"
             }
+          },
+          {
+            "id": "6422f56ca4b489a9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/inbox/key word.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "key word"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -80,8 +95,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 256.4738655090332,
-    "collapsed": true
+    "width": 256.4738655090332
   },
   "right": {
     "id": "389e2b9a5225aa4c",
@@ -208,10 +222,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2635201abb6825c0",
+  "active": "6422f56ca4b489a9",
   "lastOpenFiles": [
-    "notes/inbox/12-01會議紀錄.md",
     "notes/inbox/12-08會議紀錄.md",
+    "notes/inbox/key word.md",
+    "notes/inbox/12-01會議紀錄.md",
     "notes/inbox/八種估計模型.md",
     "notes/inbox/11-10會議後問題.md",
     "notes/inbox/交換行前說明會提問.md",
@@ -235,7 +250,6 @@
     "Clippings/Biohub - Cell Tracking During Development 3.md",
     "Clippings/Biohub - Cell Tracking During Development.md",
     "Clippings/Biohub - Cell Tracking During Development 2.md",
-    "notes/inbox/文學計畫.md",
     "notes/attachments/Pasted image 20261107214759.png",
     "notes/notes.11tydata.js.tmp.15060.39b9819e136b",
     "_includes/sedve8txr",
