@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "notes/literature/Multi-Scale Graph Channel Attention Detectors for Sonar Images in Smart Ocean(MGCA).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Multi-Scale Graph Channel Attention Detectors for Sonar Images in Smart Ocean(MGCA)"
+            }
+          },
+          {
+            "id": "62c123ad8025a25a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/literature/KDMG 論文導讀：可學習的密度圖生成.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "KDMG 論文導讀：可學習的密度圖生成"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -207,35 +222,36 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "637809a545036b92",
+  "active": "62c123ad8025a25a",
   "lastOpenFiles": [
-    "_templates/literature.md",
-    "notes/attachments/Pasted image 20260819145806.png",
-    "notes/essay/北海道大學入學申請.md",
-    "notes/inbox/Multi-Scale Graph Channel Attention Detectors for Sonar Images in Smart Ocean.md",
+    "notes/inbox/可以搞事的.md",
+    "notes/inbox/Boosting fish counting in sonar images with global attention andpoint supervision.md",
+    "notes/inbox/最佳化演算法報告須釐清部分.md",
+    "notes/inbox/交換行前說明會提問.md",
+    "notes/inbox/日本食物清單.md",
+    "notes/inbox/文學計畫.md",
+    "notes/inbox/八種估計模型.md",
+    "notes/inbox/10-27會議紀錄.md",
+    "notes/inbox/key word.md",
     "notes/literature/CNN-based Density Estimation and CrowdCounting  A Survey.md",
     "notes/literature/3D U-Net Learning Dense Volumetric Segmentation from Sparse Annotation.md",
     "notes/literature/1LoRA.md",
+    "notes/literature/Multi-Scale Graph Channel Attention Detectors for Sonar Images in Smart Ocean(MGCA).md",
+    "notes/attachments/Pasted image 20261213025459.png",
+    "notes/inbox/12-08會議紀錄.md",
+    "notes/inbox/11-03會議紀錄.md",
+    "README.md",
+    "_templates/literature.md",
+    "notes/attachments/Pasted image 20260819145806.png",
+    "notes/essay/北海道大學入學申請.md",
     "notes/research/LoRA演進.md",
     "notes/research/KL散度.md",
     "notes/research/學長碩論.md",
     "notes/research/微調(fine-tuning) 是什麼.md",
-    "notes/inbox/10-27會議紀錄.md",
-    "notes/inbox/key word.md",
     "notes/inbox/2026-10-12.md",
     "notes/research/計算機攝影學 (Computational Photography).md",
-    "notes/inbox/11-03會議紀錄.md",
     "notes/inbox/11-17會議紀錄.md",
-    "notes/inbox/12-08會議紀錄.md",
     "notes/inbox/12-01會議紀錄.md",
-    "notes/inbox/八種估計模型.md",
-    "notes/inbox/11-10會議後問題.md",
-    "notes/inbox/交換行前說明會提問.md",
-    "notes/inbox/11-24會議紀錄.md",
-    "CLAUDE.md",
-    "Clippings/4th Place Solution.md",
-    "Clippings/1st Place Solution.md",
-    "notes/inbox/日本食物清單.md",
     "notes/attachments/Pasted image 20261107214759.png",
     "notes/notes.11tydata.js.tmp.15060.39b9819e136b",
     "_includes/sedve8txr",
@@ -254,7 +270,6 @@
     "notes/attachments/Pasted image 20260908115615.png",
     "notes/attachments/Pasted image 20260908102323.png",
     "_site/attachments/Pasted image 20260907213133.png",
-    "_site/attachments/pca_cosine_similarity_concept.png",
-    "_site/attachments/Pasted image 20260907211601.png"
+    "_site/attachments/pca_cosine_similarity_concept.png"
   ]
 }
