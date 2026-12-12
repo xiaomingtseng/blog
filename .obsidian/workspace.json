@@ -4,35 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "c86d8b5d3ead3fad",
+        "id": "5704b1e09d8bfb23",
         "type": "tabs",
         "children": [
           {
-            "id": "2635201abb6825c0",
+            "id": "637809a545036b92",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notes/inbox/12-08會議紀錄.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "12-08會議紀錄"
-            }
-          },
-          {
-            "id": "6422f56ca4b489a9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "notes/inbox/key word.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "key word"
+              "title": "README"
             }
           }
         ]
@@ -221,9 +207,25 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2635201abb6825c0",
+  "active": "637809a545036b92",
   "lastOpenFiles": [
+    "_templates/literature.md",
+    "notes/attachments/Pasted image 20260819145806.png",
+    "notes/essay/北海道大學入學申請.md",
+    "notes/inbox/Multi-Scale Graph Channel Attention Detectors for Sonar Images in Smart Ocean.md",
+    "notes/literature/CNN-based Density Estimation and CrowdCounting  A Survey.md",
+    "notes/literature/3D U-Net Learning Dense Volumetric Segmentation from Sparse Annotation.md",
+    "notes/literature/1LoRA.md",
+    "notes/research/LoRA演進.md",
+    "notes/research/KL散度.md",
+    "notes/research/學長碩論.md",
+    "notes/research/微調(fine-tuning) 是什麼.md",
+    "notes/inbox/10-27會議紀錄.md",
     "notes/inbox/key word.md",
+    "notes/inbox/2026-10-12.md",
+    "notes/research/計算機攝影學 (Computational Photography).md",
+    "notes/inbox/11-03會議紀錄.md",
+    "notes/inbox/11-17會議紀錄.md",
     "notes/inbox/12-08會議紀錄.md",
     "notes/inbox/12-01會議紀錄.md",
     "notes/inbox/八種估計模型.md",
@@ -234,21 +236,6 @@
     "Clippings/4th Place Solution.md",
     "Clippings/1st Place Solution.md",
     "notes/inbox/日本食物清單.md",
-    "notes/inbox/11-17會議紀錄.md",
-    "notes/literature/KDMG 論文導讀：可學習的密度圖生成.md",
-    "notes/literature/CMA-ES.md",
-    "notes/research/NOV.  第一周會議後續.md",
-    "notes/research/LoRA演進.md",
-    "notes/research/KL散度.md",
-    "notes/research/計算機攝影學 (Computational Photography).md",
-    "notes/inbox/最佳化演算法報告須釐清部分.md",
-    "notes/inbox/可以搞事的.md",
-    "Clippings/Multi-scale MBES features, GBDTCNN ensemble, targeted flips.md",
-    "Clippings/Biohub - Cell Tracking During Development 1.md",
-    "Clippings/Predicting Student Health Risk.md",
-    "Clippings/Biohub - Cell Tracking During Development 3.md",
-    "Clippings/Biohub - Cell Tracking During Development.md",
-    "Clippings/Biohub - Cell Tracking During Development 2.md",
     "notes/attachments/Pasted image 20261107214759.png",
     "notes/notes.11tydata.js.tmp.15060.39b9819e136b",
     "_includes/sedve8txr",
@@ -268,7 +255,6 @@
     "notes/attachments/Pasted image 20260908102323.png",
     "_site/attachments/Pasted image 20260907213133.png",
     "_site/attachments/pca_cosine_similarity_concept.png",
-    "_site/attachments/Pasted image 20260907211601.png",
-    "_site/attachments/Pasted image 20260907211043.png"
+    "_site/attachments/Pasted image 20260907211601.png"
   ]
 }
