@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notes/literature/KDMG 論文導讀：可學習的密度圖生成.md",
+                "file": "notes/inbox/有空多了解的.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "KDMG 論文導讀：可學習的密度圖生成"
+              "title": "有空多了解的"
             }
           }
         ],
@@ -224,6 +224,7 @@
   },
   "active": "62c123ad8025a25a",
   "lastOpenFiles": [
+    "notes/literature/KDMG 論文導讀：可學習的密度圖生成.md",
     "notes/inbox/可以搞事的.md",
     "notes/inbox/Boosting fish counting in sonar images with global attention andpoint supervision.md",
     "notes/inbox/最佳化演算法報告須釐清部分.md",
@@ -232,7 +233,7 @@
     "notes/inbox/文學計畫.md",
     "notes/inbox/八種估計模型.md",
     "notes/inbox/10-27會議紀錄.md",
-    "notes/inbox/key word.md",
+    "notes/inbox/有空多了解的.md",
     "notes/literature/CNN-based Density Estimation and CrowdCounting  A Survey.md",
     "notes/literature/3D U-Net Learning Dense Volumetric Segmentation from Sparse Annotation.md",
     "notes/literature/1LoRA.md",
@@ -251,7 +252,6 @@
     "notes/inbox/2026-10-12.md",
     "notes/research/計算機攝影學 (Computational Photography).md",
     "notes/inbox/11-17會議紀錄.md",
-    "notes/inbox/12-01會議紀錄.md",
     "notes/attachments/Pasted image 20261107214759.png",
     "notes/notes.11tydata.js.tmp.15060.39b9819e136b",
     "_includes/sedve8txr",
