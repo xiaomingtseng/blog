@@ -35,8 +35,7 @@
               "title": "key word"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -222,10 +221,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6422f56ca4b489a9",
+  "active": "2635201abb6825c0",
   "lastOpenFiles": [
-    "notes/inbox/12-08會議紀錄.md",
     "notes/inbox/key word.md",
+    "notes/inbox/12-08會議紀錄.md",
     "notes/inbox/12-01會議紀錄.md",
     "notes/inbox/八種估計模型.md",
     "notes/inbox/11-10會議後問題.md",
