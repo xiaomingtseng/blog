@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notes/inbox/要幹嘛.md",
+                "file": "notes/inbox/12-15會議紀錄.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "要幹嘛"
+              "title": "12-15會議紀錄"
             }
           }
         ],
@@ -224,10 +224,11 @@
   },
   "active": "c835e9aac6911681",
   "lastOpenFiles": [
+    "notes/inbox/11-17會議紀錄.md",
+    "notes/inbox/要幹嘛.md",
     "notes/inbox/有空多了解的.md",
     "notes/inbox/論文提問絲路.md",
     "notes/inbox/專題討論心得印象.md",
-    "notes/inbox/要幹嘛.md",
     "notes/inbox/12-15會議紀錄.md",
     "notes/inbox/12-08會議紀錄.md",
     "notes/inbox/12-01會議紀錄.md",
@@ -252,7 +253,6 @@
     "notes/attachments/Pasted image 20260819145806.png",
     "notes/essay/北海道大學入學申請.md",
     "notes/research/LoRA演進.md",
-    "notes/research/KL散度.md",
     "notes/attachments/Pasted image 20261107214759.png",
     "notes/notes.11tydata.js.tmp.15060.39b9819e136b",
     "_includes/sedve8txr",
