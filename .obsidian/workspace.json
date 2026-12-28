@@ -31,7 +31,7 @@
               "type": "markdown",
               "state": {
                 "file": "notes/inbox/Multi-Scale Graph Channel Attention Detectorsfor Sonar Images in Smart Ocean.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
@@ -58,8 +58,7 @@
               "title": "Learning To Count Objects in Images"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -246,11 +245,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1fdc46b84aae5e59",
+  "active": "f91a41253dd9f7cb",
   "lastOpenFiles": [
+    "notes/inbox/Multi-Scale Graph Channel Attention Detectorsfor Sonar Images in Smart Ocean.md",
     "notes/inbox/Learning To Count Objects in Images.md",
     "notes/inbox/12-15會議紀錄.md",
-    "notes/inbox/Multi-Scale Graph Channel Attention Detectorsfor Sonar Images in Smart Ocean.md",
     "notes/inbox/有空多了解的.md",
     "notes/essay/北海道大學入學申請.md",
     "README.md",
