@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notes/inbox/12-15會議紀錄.md",
+                "file": "notes/inbox/要幹嘛.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "12-15會議紀錄"
+              "title": "要幹嘛"
             }
           },
           {
@@ -117,8 +117,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 256.4738655090332,
-    "collapsed": true
+    "width": 256.4738655090332
   },
   "right": {
     "id": "389e2b9a5225aa4c",
@@ -247,10 +246,11 @@
   },
   "active": "f91a41253dd9f7cb",
   "lastOpenFiles": [
-    "notes/inbox/Multi-Scale Graph Channel Attention Detectorsfor Sonar Images in Smart Ocean.md",
-    "notes/inbox/12-15會議紀錄.md",
-    "notes/inbox/Learning To Count Objects in Images.md",
+    "notes/inbox/可以搞事的.md",
     "notes/inbox/有空多了解的.md",
+    "notes/inbox/12-15會議紀錄.md",
+    "notes/inbox/Multi-Scale Graph Channel Attention Detectorsfor Sonar Images in Smart Ocean.md",
+    "notes/inbox/Learning To Count Objects in Images.md",
     "notes/essay/北海道大學入學申請.md",
     "README.md",
     "CLAUDE.md",
@@ -270,7 +270,6 @@
     "notes/inbox/文學計畫.md",
     "notes/inbox/八種估計模型.md",
     "notes/inbox/未命名.md",
-    "notes/inbox/可以搞事的.md",
     "notes/inbox/日本食物清單.md",
     "notes/inbox/10-27會議紀錄.md",
     "notes/attachments/Pasted image 20261213205112.png",
