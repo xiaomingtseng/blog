@@ -23,8 +23,26 @@
               "icon": "lucide-file",
               "title": "要幹嘛"
             }
+          },
+          {
+            "id": "3d9298e55f99b88a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/inbox/12-29會議紀錄.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "12-29會議紀錄"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -210,11 +228,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f91a41253dd9f7cb",
+  "active": "3d9298e55f99b88a",
   "lastOpenFiles": [
+    "notes/inbox/要幹嘛.md",
+    "notes/inbox/12-29會議紀錄.md",
     "notes/inbox/Learning To Count Objects in Images.md",
     "notes/inbox/Multi-Scale Graph Channel Attention Detectorsfor Sonar Images in Smart Ocean.md",
-    "notes/inbox/要幹嘛.md",
     "notes/inbox/可以搞事的.md",
     "notes/inbox/有空多了解的.md",
     "notes/inbox/12-15會議紀錄.md",
@@ -237,7 +256,6 @@
     "notes/inbox/八種估計模型.md",
     "notes/inbox/未命名.md",
     "notes/inbox/日本食物清單.md",
-    "notes/inbox/10-27會議紀錄.md",
     "notes/attachments/Pasted image 20261213205112.png",
     "notes/attachments/Pasted image 20261213025459.png",
     "notes/attachments/Pasted image 20260819145806.png",
