@@ -23,40 +23,6 @@
               "icon": "lucide-file",
               "title": "要幹嘛"
             }
-          },
-          {
-            "id": "1fdc46b84aae5e59",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "notes/inbox/Multi-Scale Graph Channel Attention Detectorsfor Sonar Images in Smart Ocean.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Multi-Scale Graph Channel Attention Detectorsfor Sonar Images in Smart Ocean"
-            }
-          },
-          {
-            "id": "2ed98a9a84b5060d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "notes/inbox/Learning To Count Objects in Images.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Learning To Count Objects in Images"
-            }
           }
         ]
       }
@@ -246,11 +212,12 @@
   },
   "active": "f91a41253dd9f7cb",
   "lastOpenFiles": [
+    "notes/inbox/Learning To Count Objects in Images.md",
+    "notes/inbox/Multi-Scale Graph Channel Attention Detectorsfor Sonar Images in Smart Ocean.md",
+    "notes/inbox/要幹嘛.md",
     "notes/inbox/可以搞事的.md",
     "notes/inbox/有空多了解的.md",
     "notes/inbox/12-15會議紀錄.md",
-    "notes/inbox/Multi-Scale Graph Channel Attention Detectorsfor Sonar Images in Smart Ocean.md",
-    "notes/inbox/Learning To Count Objects in Images.md",
     "notes/essay/北海道大學入學申請.md",
     "README.md",
     "CLAUDE.md",
@@ -265,7 +232,6 @@
     "notes/literature/1LoRA.md",
     "notes/literature/3D U-Net Learning Dense Volumetric Segmentation from Sparse Annotation.md",
     "notes/inbox/赴日前準備.md",
-    "notes/inbox/要幹嘛.md",
     "notes/inbox/論文提問絲路.md",
     "notes/inbox/文學計畫.md",
     "notes/inbox/八種估計模型.md",
