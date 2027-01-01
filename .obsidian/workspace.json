@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notes/inbox/可以搞事的.md",
+                "file": "notes/inbox/知識鏈.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "可以搞事的"
+              "title": "知識鏈"
             }
           }
         ],
@@ -230,15 +230,18 @@
   },
   "active": "3d9298e55f99b88a",
   "lastOpenFiles": [
-    "notes/inbox/有空多了解的.md",
-    "notes/inbox/未命名.md",
     "notes/inbox/可以搞事的.md",
     "notes/inbox/日本食物清單.md",
+    "notes/inbox/八種估計模型.md",
     "notes/inbox/文學計畫.md",
+    "notes/inbox/要幹嘛.md",
+    "notes/inbox/論文提問絲路.md",
+    "notes/inbox/赴日前準備.md",
+    "notes/inbox/知識鏈.md",
+    "notes/inbox/未命名.md",
     "notes/inbox/11-03會議紀錄.md",
     "notes/inbox/10-27會議紀錄.md",
     "notes/inbox/12-29會議紀錄.md",
-    "notes/inbox/要幹嘛.md",
     "notes/inbox/Learning To Count Objects in Images.md",
     "notes/inbox/Multi-Scale Graph Channel Attention Detectorsfor Sonar Images in Smart Ocean.md",
     "notes/inbox/12-15會議紀錄.md",
@@ -253,9 +256,6 @@
     "notes/literature/Cross-scene Crowd Counting via Deep Convolutional Neural Networks.md",
     "notes/literature/CNN-based Density Estimation and CrowdCounting  A Survey.md",
     "notes/literature/Boosting fish counting in sonar images with global attention andpoint supervision.md",
-    "notes/literature/1LoRA.md",
-    "notes/literature/3D U-Net Learning Dense Volumetric Segmentation from Sparse Annotation.md",
-    "notes/inbox/赴日前準備.md",
     "notes/attachments/Pasted image 20261213205112.png",
     "notes/attachments/Pasted image 20261213025459.png",
     "notes/attachments/Pasted image 20260819145806.png",
