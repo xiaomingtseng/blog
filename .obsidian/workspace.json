@@ -57,26 +57,9 @@
               "icon": "lucide-file",
               "title": "整理絲路"
             }
-          },
-          {
-            "id": "a32f1c04eaef72e4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "notes/inbox/可以搞事的.md",
-                "mode": "preview",
-                "source": true,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "可以搞事的"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -262,13 +245,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a32f1c04eaef72e4",
+  "active": "328cd888378f26bb",
   "lastOpenFiles": [
+    "notes/inbox/可以搞事的.md",
     "notes/inbox/赴日前準備.md",
     "notes/inbox/論文提問絲路.md",
     "notes/inbox/要幹嘛.md",
     "notes/inbox/知識鏈.md",
-    "notes/inbox/可以搞事的.md",
     "notes/inbox/日本食物清單.md",
     "notes/inbox/八種估計模型.md",
     "notes/inbox/LADS.md",
