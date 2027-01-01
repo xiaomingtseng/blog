@@ -64,15 +64,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notes/literature/1LoRA.md",
-                "mode": "source",
+                "file": "notes/inbox/LADS.md",
+                "mode": "preview",
                 "source": true,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1LoRA"
+              "title": "LADS"
             }
           }
         ],
@@ -264,6 +264,7 @@
   },
   "active": "a32f1c04eaef72e4",
   "lastOpenFiles": [
+    "notes/literature/1LoRA.md",
     "notes/literature/3D U-Net Learning Dense Volumetric Segmentation from Sparse Annotation.md",
     "notes/inbox/LADS.md",
     "notes/inbox/整理絲路.md",
@@ -289,7 +290,6 @@
     "notes/essay/碩零準備.md",
     "notes/literature/Multi-Scale Graph Channel Attention Detectors for Sonar Images in Smart Ocean(MGCA).md",
     "notes/literature/KDMG 論文導讀：可學習的密度圖生成.md",
-    "notes/literature/Cross-scene Crowd Counting via Deep Convolutional Neural Networks.md",
     "notes/attachments/Pasted image 20261213205112.png",
     "notes/attachments/Pasted image 20261213025459.png",
     "notes/attachments/Pasted image 20260819145806.png",
