@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notes/inbox/知識鏈.md",
+                "file": "notes/inbox/要幹嘛.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,11 +38,28 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "知識鏈"
+              "title": "要幹嘛"
+            }
+          },
+          {
+            "id": "328cd888378f26bb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/inbox/整理絲路.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "整理絲路"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -228,21 +245,21 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3d9298e55f99b88a",
+  "active": "328cd888378f26bb",
   "lastOpenFiles": [
+    "notes/inbox/要幹嘛.md",
+    "notes/inbox/整理絲路.md",
+    "notes/inbox/Learning To Count Objects in Images.md",
+    "notes/inbox/知識鏈.md",
     "notes/inbox/可以搞事的.md",
     "notes/inbox/日本食物清單.md",
     "notes/inbox/八種估計模型.md",
     "notes/inbox/文學計畫.md",
-    "notes/inbox/要幹嘛.md",
     "notes/inbox/論文提問絲路.md",
     "notes/inbox/赴日前準備.md",
-    "notes/inbox/知識鏈.md",
-    "notes/inbox/未命名.md",
     "notes/inbox/11-03會議紀錄.md",
     "notes/inbox/10-27會議紀錄.md",
     "notes/inbox/12-29會議紀錄.md",
-    "notes/inbox/Learning To Count Objects in Images.md",
     "notes/inbox/Multi-Scale Graph Channel Attention Detectorsfor Sonar Images in Smart Ocean.md",
     "notes/inbox/12-15會議紀錄.md",
     "notes/essay/北海道大學入學申請.md",
